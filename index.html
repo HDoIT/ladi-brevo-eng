@@ -493,6 +493,26 @@
             border-color: #e65c00 !important;
         }
     </style>
+    <style>
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .faq-item.active .faq-content {
+            max-height: 500px;
+            transition: max-height 0.5s ease-in;
+        }
+        
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
 </head>
 
 <body class="__variable_bdabd5 __variable_56ba12 __variable_78f221 antialiased">
@@ -1219,56 +1239,74 @@
                 <div class="max-w-4xl mx-auto">
                     <div class="text-center mb-16">
                         <h2 class="text-4xl font-bold text-gray-900 mb-4">❓ Frequently Asked Questions</h2>
-                        <p class="text-xl text-gray-600">Answers to common questions about switching from Brevo to
-                            GoHighLevel</p>
+                        <p class="text-xl text-gray-600">Answers to common questions about switching from Brevo to GoHighLevel</p>
                     </div>
                     <div class="space-y-4">
                         <!-- FAQ 1 -->
-                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg">
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">1. Can GoHighLevel completely replace
-                                Brevo?</h3>
-                            <p class="text-gray-700">Absolutely! GoHighLevel offers all the essential features of Brevo
-                                but with significant improvements in CRM capabilities, automation, funnel building, and
-                                multi-channel marketing. The platform is designed specifically to address Brevo's
-                                weaknesses while maintaining all its strengths.
-                            </p>
+                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg faq-item">
+                            <div class="flex justify-between items-center cursor-pointer">
+                                <h3 class="text-xl font-bold text-gray-900">1. Can GoHighLevel completely replace Brevo?</h3>
+                                <span class="faq-icon text-blue-600 text-2xl font-bold">+</span>
+                            </div>
+                            <div class="faq-content mt-4">
+                                <p class="text-gray-700">Absolutely! GoHighLevel offers all the essential features of Brevo
+                                    but with significant improvements in CRM capabilities, automation, funnel building, and
+                                    multi-channel marketing. The platform is designed specifically to address Brevo's
+                                    weaknesses while maintaining all its strengths.
+                                </p>
+                            </div>
                         </div>
                         <!-- FAQ 2 -->
-                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg">
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">2. Is GoHighLevel easy to use for
-                                beginners?
-                            </h3>
-                            <p class="text-gray-700">Yes! While GoHighLevel is more powerful than Brevo, it features an
-                                intuitive dashboard with ready-to-use templates for funnels, emails, and workflows. The
-                                learning curve is minimal, especially for those already familiar with marketing
-                                automation platforms.
-                            </p>
+                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg faq-item">
+                            <div class="flex justify-between items-center cursor-pointer">
+                                <h3 class="text-xl font-bold text-gray-900">2. Is GoHighLevel easy to use for beginners?</h3>
+                                <span class="faq-icon text-blue-600 text-2xl font-bold">+</span>
+                            </div>
+                            <div class="faq-content mt-4">
+                                <p class="text-gray-700">Yes! While GoHighLevel is more powerful than Brevo, it features an
+                                    intuitive dashboard with ready-to-use templates for funnels, emails, and workflows. The
+                                    learning curve is minimal, especially for those already familiar with marketing
+                                    automation platforms.
+                                </p>
+                            </div>
                         </div>
                         <!-- FAQ 3 -->
-                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg">
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">3. Can I migrate from Brevo to GoHighLevel?
-                            </h3>
-                            <p class="text-gray-700">Absolutely. You can easily import your contacts from Brevo and
-                                rebuild your automation flows within GoHighLevel. The platform offers migration support
-                                and documentation to make the transition smooth.</p>
+                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg faq-item">
+                            <div class="flex justify-between items-center cursor-pointer">
+                                <h3 class="text-xl font-bold text-gray-900">3. Can I migrate from Brevo to GoHighLevel?</h3>
+                                <span class="faq-icon text-blue-600 text-2xl font-bold">+</span>
+                            </div>
+                            <div class="faq-content mt-4">
+                                <p class="text-gray-700">Absolutely. You can easily import your contacts from Brevo and
+                                    rebuild your automation flows within GoHighLevel. The platform offers migration support
+                                    and documentation to make the transition smooth.</p>
+                            </div>
                         </div>
                         <!-- FAQ 4 -->
-                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg">
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">4. Does Brevo have any advantage over
-                                GoHighLevel?</h3>
-                            <p class="text-gray-700">Brevo may be slightly simpler for businesses that only need basic
-                                email/SMS marketing without CRM, funnels, or advanced automation. However, for
-                                businesses planning to scale, GoHighLevel's all-in-one approach provides significantly
-                                more value.</p>
+                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg faq-item">
+                            <div class="flex justify-between items-center cursor-pointer">
+                                <h3 class="text-xl font-bold text-gray-900">4. Does Brevo have any advantage over GoHighLevel?</h3>
+                                <span class="faq-icon text-blue-600 text-2xl font-bold">+</span>
+                            </div>
+                            <div class="faq-content mt-4">
+                                <p class="text-gray-700">Brevo may be slightly simpler for businesses that only need basic
+                                    email/SMS marketing without CRM, funnels, or advanced automation. However, for
+                                    businesses planning to scale, GoHighLevel's all-in-one approach provides significantly
+                                    more value.</p>
+                            </div>
                         </div>
                         <!-- FAQ 5 -->
-                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg">
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">5. Is GoHighLevel suitable for solo
-                                freelancers?</h3>
-                            <p class="text-gray-700">Yes! Many freelancers use GoHighLevel both to manage their own
-                                clients and to resell it as a white-label SaaS. The platform scales from individual
-                                users to large agencies, making it perfect for freelancers planning to grow their
-                                business.</p>
+                        <div class="bg-gray-50 rounded-xl p-6 shadow-lg faq-item">
+                            <div class="flex justify-between items-center cursor-pointer">
+                                <h3 class="text-xl font-bold text-gray-900">5. Is GoHighLevel suitable for solo freelancers?</h3>
+                                <span class="faq-icon text-blue-600 text-2xl font-bold">+</span>
+                            </div>
+                            <div class="faq-content mt-4">
+                                <p class="text-gray-700">Yes! Many freelancers use GoHighLevel both to manage their own
+                                    clients and to resell it as a white-label SaaS. The platform scales from individual
+                                    users to large agencies, making it perfect for freelancers planning to grow their
+                                    business.</p>
+                            </div>
                         </div>
                     </div>
                     <div class="text-center mt-12">
@@ -1287,6 +1325,7 @@
                 </div>
             </div>
         </section>
+
         <section class="py-20 bg-gradient-to-r from-primary to-blue-700">
             <div class="container mx-auto px-6">
                 <div class="max-w-5xl mx-auto text-center text-white">
@@ -1461,6 +1500,35 @@
                     } else {
                         icon.classList.remove('ri-add-line');
                         icon.classList.add('ri-subtract-line');
+                    }
+                });
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const header = item.querySelector('.flex.items-center');
+                const content = item.querySelector('.faq-content');
+                const icon = item.querySelector('.faq-icon');
+                
+                header.addEventListener('click', () => {
+                    // Toggle current item
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all items first
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        const otherIcon = otherItem.querySelector('.faq-icon');
+                        otherIcon.textContent = '+';
+                    });
+                    
+                    // If it wasn't active, open it
+                    if (!isActive) {
+                        item.classList.add('active');
+                        icon.textContent = '-';
                     }
                 });
             });
